@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+detail.json
+check_detail.py
+fetch.sh
+__pycache__/
+*.pyc
