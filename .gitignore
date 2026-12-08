@@ -5,3 +5,4 @@ check_detail.py
 fetch.sh
 __pycache__/
 *.pyc
+bundle.tar.gz
